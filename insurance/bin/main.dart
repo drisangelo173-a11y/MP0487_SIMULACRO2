@@ -4,6 +4,7 @@ import 'package:insurance/src/constants.dart';
 
 void main() {
   // Initialize insurance data collections
+  // first commit
   List<Policy> policies = [
     Policy(
       id: AppConstants.defaultAutoInsuranceId,
